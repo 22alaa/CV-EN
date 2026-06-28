@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alaa CV</title>
+
+<link rel="stylesheet" href="Style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="title">
+    <span class="typewriter"><strong>Alaa Jamal Almahdi</strong></span><br>
+    <small><i>Software Engineering</i></small>
+</header>
+
+<div class="cv-container">
+
+<!-- SIDEBAR -->
+<aside class="cv-sidebar">
+
+    <img src="Imags/woman.png" alt="Profile">
+
+    <div class="card">
+        <h3>Contact</h3>
+        <p>Email: alaaalkamil2005@gmail.com</p>
+        <p>Phone: 0920622415</p>
+        <p>Location: Libya - Janzour</p>
+    </div>
+
+    <div class="card">
+        <h3>Social</h3>
+        <div class="social-links">
+            <a href="https://www.facebook.com/alaa.jd.901981" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://github.com/22alaa" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.instagram.com/alaa.al.kamil/" target="_blank"><i class="fab fa-instagram"></i></a>
+        </div>
+    </div>
+
+</aside>
+
+<!-- MAIN -->
+<main class="cv-main">
+
+<!-- ABOUT -->
+<section class="card">
+    <h2>About Me</h2>
+    <p>
+        I am a Software Engineering student with a strong focus on English language development.
+        I balance technical studies with improving communication, writing, and speaking skills.
+        My goal is to grow in both fields and use English effectively in academic and professional environments.
+    </p>
+</section>
+
+<!-- PROFILE -->
+<section class="card">
+    <h2>Profile</h2>
+    <ul>
+        <li><strong>Name:</strong> Alaa Jamal Almahdi</li>
+        <li><strong>Field:</strong> Software Engineering</li>
+        <li><strong>Focus:</strong> English Communication & Development</li>
+        <li><strong>Level:</strong> Intermediate</li>
+        <li><strong>Experience:</strong> +6 years</li>
+    </ul>
+</section>
+
+<!-- SKILLS -->
+<section class="card">
+    <h2>Skills</h2>
+
+    <div class="skill">
+        <span>English Communication</span>
+        <div class="bar"><div style="width:75%"></div></div>
+    </div>
+
+    <div class="skill">
+        <span>Writing Skills</span>
+        <div class="bar"><div style="width:70%"></div></div>
+    </div>
+
+    <div class="skill">
+        <span>Reading & Vocabulary</span>
+        <div class="bar"><div style="width:80%"></div></div>
+    </div>
+
+    <div class="skill">
+        <span>Speaking Skills</span>
+        <div class="bar"><div style="width:60%"></div></div>
+    </div>
+
+    <div class="skill">
+        <span>Work Under Pressure</span>
+        <div class="bar"><div style="width:85%"></div></div>
+    </div>
+
+</section>
+<!-- LEARNING -->
+<section class="card">
+    <h2>Learning</h2>
+    <ul>
+        <li>English Grammar Basics</li>
+        <li>Vocabulary Development</li>
+        <li>Listening Practice</li>
+        <li>Speaking Improvement</li>
+    </ul>
+</section>
+
+</main>
+</div>
+
+<footer>
+<small>© 2026 Alaa Jamal Almahdi — CV</small>
+</footer>
+
+
+    <script>
+  
+
+       
+        const revealElements = document.querySelectorAll('.reveal');
+
+      
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+              
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active'); 
+                 
+                    // observer.unobserve(entry.target); 
+                } else {
+                 
+                    entry.target.classList.remove('active');
+                }
+            });
+        }, {
+      
+            threshold: 0.15 
+        });
+
+    
+        revealElements.forEach((el) => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
